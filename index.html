@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Color Generator</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body id="page" class="bg-slate-900 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white text-center rounded-3xl p-10 shadow-2xl ">
+        <h1 id="colorCode" class="font-bold text-4xl mb-6">#FFFFFF</h1>
+        <p id="rgbCode" class="font-bold text-4xl mb-6" ></p>
+
+
+        <button
+        id="generator"
+        class="bg-blue-600 hover:bg-blue-700 text-white rounded-xl font-bold px-8 py-3">
+
+        Generate Color
+        
+        </button>
+        <button
+        id="copy"
+        class="bg-green-900 px-2 text-white rounded-xl">
+        Copy
+        </button>
+
+        <button id="deleteHistory" class="mb-2">Delete</button>
+
+        <p id="message">
+             
+        </p>
+
+        
+
+        
+    </div>
+
+    <div id="history" class="bg-white text-center rounded-3xl p-10 shadow-2xl mr-2">
+        <h1>History</h1>
+        
+    </div>
+
+    
+    
+
+
+    <script src="app.js"></script>
+</body>
+</html>
